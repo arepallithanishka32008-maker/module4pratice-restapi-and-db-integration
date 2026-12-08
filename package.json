@@ -1,0 +1,14 @@
+{
+  "name": "fedf-part8-database-integration",
+  "version": "1.0.0",
+  "description": "FEDF Module 4 Part 8 - Student REST API with MySQL",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.0"
+  }
+}
